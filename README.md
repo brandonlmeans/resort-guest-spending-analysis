@@ -1,7 +1,9 @@
 # Keeping Guests In-House
 ### What drives on-property spending at a resort hotel, and what it means for Keys resorts
 
-**Tools:** R (tidyverse, ggplot2, broom) · logistic regression · public hotel booking data
+**Tools:** R (tidyverse, ggplot2, broom) · logistic regression · Tableau Public · public hotel booking data
+
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/brandon.means/viz/KeepingGuestsIn-HouseResortGuestSpendingAnalysis/KeepingGuestsIn-HouseWhatDrivesResortDiningPackagesandRepeatStays)**
 
 ## The question
 A resort earns more when guests eat, drink and stay on property instead of spending that money elsewhere. In the Florida Keys, that money is a big share of every trip: in 2025, Islamorada visitors spent **$560 of their $1,120 per-person trip spend (50%) outside their lodging**, and Keys-wide it was 53%.
@@ -80,5 +82,6 @@ raw/      hotels.csv (downloaded by the script) and Keys visitor profile data
 clean/    tidy summary tables
 charts/   PNG charts
 results/  logistic regression output and summary.txt
-scripts/  analysis.R
+tableau/  data file behind the Tableau dashboard
+scripts/  analysis.R (analysis + charts), build_summary_docx.js (Word summary)
 ```
