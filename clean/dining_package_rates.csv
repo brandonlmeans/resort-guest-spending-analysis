@@ -1,0 +1,22 @@
+variable,group,stays,dining_package_rate
+party,Adults only,25757,0.19466552781768062
+party,Family with kids,2485,0.2837022132796781
+stay_length,1-2 nights,10868,0.11566065513433935
+stay_length,3-4 nights,7095,0.17068357998590555
+stay_length,5-7 nights,7502,0.31178352439349505
+stay_length,8+ nights,2777,0.3284119553474973
+season,Summer,8288,0.26327220077220076
+season,Winter,5984,0.14354946524064172
+season,Spring,7480,0.19425133689839572
+season,Fall,6490,0.18875192604006163
+market_segment,Online TA,11293,0.15478615071283094
+market_segment,Corporate,1908,0.041928721174004195
+market_segment,Direct,5527,0.16175140220734577
+market_segment,Groups,3263,0.3558075390744713
+market_segment,Offline TA/TO,6251,0.29371300591905297
+customer_type,Contract,1606,0.3393524283935243
+customer_type,Group,246,0.1016260162601626
+customer_type,Transient,20274,0.17159909243365887
+customer_type,Transient-Party,6116,0.2730542838456507
+repeat_guest,First-time guest,26714,0.20988994534700905
+repeat_guest,Repeat guest,1528,0.07329842931937172

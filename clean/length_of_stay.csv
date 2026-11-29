@@ -1,0 +1,22 @@
+variable,group,stays,avg_nights,median_nights,avg_room_revenue
+party,Adults only,25757,4.18,3,381.73
+party,Family with kids,2485,4.47,4,711.17
+season,Summer,8288,5.29,5,780.37
+season,Winter,5984,3,2,179.21
+season,Spring,7480,3.96,3,282.22
+season,Fall,6490,4.22,4,300.22
+market_segment,Online TA,11293,3.86,3,438.49
+market_segment,Corporate,1908,2.18,1,111.24
+market_segment,Direct,5527,3.43,2,441.76
+market_segment,Groups,3263,4.01,3,272.25
+market_segment,Offline TA/TO,6251,6.24,7,496.8
+customer_type,Contract,1606,8.53,7,676.79
+customer_type,Group,246,2.94,2,270.46
+customer_type,Transient,20274,3.99,3,421.81
+customer_type,Transient-Party,6116,3.85,3,309.73
+meal,Breakfast only,21655,3.82,3,338.7
+meal,Full board,302,4.85,4,765.38
+meal,Half board,5417,5.67,5,673.91
+meal,Room only,868,4.56,3,441.71
+repeat_guest,First-time guest,26714,4.32,3,422.86
+repeat_guest,Repeat guest,1528,2.28,1,198.4
