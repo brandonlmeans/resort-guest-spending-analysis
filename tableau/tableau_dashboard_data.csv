@@ -1,0 +1,31 @@
+view,label,series,value_pct
+Dining package rate by stay length,1-2 nights,Adults only,11.3
+Dining package rate by stay length,1-2 nights,Family with kids,15.3
+Dining package rate by stay length,3-4 nights,Adults only,16.3
+Dining package rate by stay length,3-4 nights,Family with kids,24.5
+Dining package rate by stay length,5-7 nights,Adults only,30.0
+Dining package rate by stay length,5-7 nights,Family with kids,39.5
+Dining package rate by stay length,8+ nights,Adults only,32.6
+Dining package rate by stay length,8+ nights,Family with kids,36.4
+Dining package rate by booking channel,Corporate,All guests,4.2
+Dining package rate by booking channel,Direct,All guests,16.2
+Dining package rate by booking channel,Group booking,All guests,35.6
+Dining package rate by booking channel,Tour operator / offline agent,All guests,29.4
+Dining package rate by booking channel,Online travel agency,All guests,15.5
+Dining package rate by month,04 Apr,All guests,23.3
+Dining package rate by month,08 Aug,All guests,30.4
+Dining package rate by month,12 Dec,All guests,17.8
+Dining package rate by month,02 Feb,All guests,14.8
+Dining package rate by month,01 Jan,All guests,10.2
+Dining package rate by month,07 Jul,All guests,25.5
+Dining package rate by month,06 Jun,All guests,21.1
+Dining package rate by month,03 Mar,All guests,14.4
+Dining package rate by month,05 May,All guests,20.6
+Dining package rate by month,11 Nov,All guests,15.9
+Dining package rate by month,10 Oct,All guests,15.5
+Dining package rate by month,09 Sep,All guests,25.7
+Repeat guest share by booking channel,Corporate,All guests,27.3
+Repeat guest share by booking channel,Direct,All guests,9.7
+Repeat guest share by booking channel,Group booking,All guests,1.0
+Repeat guest share by booking channel,Tour operator / offline agent,All guests,2.0
+Repeat guest share by booking channel,Online travel agency,All guests,2.8
