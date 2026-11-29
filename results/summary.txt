@@ -1,0 +1,14 @@
+Completed resort stays analyzed: 28242
+Dining package rate overall: 20.2%
+Dining package rate, families: 28.4% | adults only: 19.5%
+Dining package rate by stay length: 1-2 nights 11.6% | 3-4 nights 17.1% | 5-7 nights 31.2% | 8+ nights 32.8%
+Dining package rate by season: Summer 26.3% | Winter 14.4% | Spring 19.4% | Fall 18.9%
+Dining package rate by channel: Online TA 15.5% | Corporate 4.2% | Direct 16.2% | Groups 35.6% | Offline TA/TO 29.4%
+Model McFadden pseudo R-squared: 0.093
+Average nights overall: 4.21
+Average nights by channel: Online TA 3.86 | Corporate 2.18 | Direct 3.43 | Groups 4.01 | Offline TA/TO 6.24
+Average nights by meal plan: Breakfast only 3.82 | Full board 4.85 | Half board 5.67 | Room only 4.56
+Repeat guests: 5.4% of stays
+Repeat vs first-time: nights 2.28 vs 4.32 | ADR 69.80 vs 94.33 | room revenue 198 vs 423 | lead time 22 vs 83 days
+Repeat share by channel: Corporate 27.3% | Direct 9.7% | Online TA 2.8% | Offline TA/TO 2.0% | Groups 1.0%
+Keys spend outside the room (share of trip spend): Islamorada 2024 56.5% | Key Largo 2024 50.0% | Keys-Wide 2024 42.8% | Marathon 2024 39.3% | Islamorada 2025 50.0% | Key Largo 2025 51.8% | Keys-Wide 2025 52.9% | Marathon 2025 52.5%
